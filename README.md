@@ -72,16 +72,32 @@ security posture.
 
 ### 5.3 Supporting Evidence
 
-| Activity | Screenshot |
-|---|---|
-| WHOIS lookup | [Screenshot 01](screenshots/M1/1_Whois_MH.png) |
-| Web technology identification | [Screenshot 02](screenshots/M1/2_Whatweb_MH.png) |
-| DNS lookup | [Screenshot 03](screenshots/M1/3_Nslookup_MH.png) |
-| HTTP response inspection | [Screenshot 04](screenshots/M1/4_Curl_MH.png) |
-| Firewall identification | [Screenshot 05](screenshots/M1/5_Wafw00f_MH.png) |
-| DNS reconnaissance | [Additional evidence](screenshots/M1/6_DNSrecon_MH.png) |
+#### WHOIS Lookup
+
+![WHOIS Lookup](screenshots/M1/1_Whois_MH.png)
+
+#### Web Technology Identification
+
+![WhatWeb Results](screenshots/M1/2_Whatweb_MH.png)
+
+#### DNS Lookup
+
+![Nslookup Results](screenshots/M1/3_Nslookup_MH.png)
+
+#### HTTP Response Inspection
+
+![cURL Results](screenshots/M1/4_Curl_MH.png)
+
+#### Web Application Firewall Identification
+
+![Wafw00f Results](screenshots/M1/5_Wafw00f_MH.png)
+
+#### DNS Reconnaissance
+
+![DNSRecon Results](screenshots/M1/6_DNSrecon_MH.png)
 
 [View complete Milestone 1 evidence](screenshots/M1/)
+
 
 ### 5.4 Observations
 
