@@ -1,64 +1,58 @@
-# Week 4 – Web Application Penetration Testing
+# Week 4 | Web Application Penetration Testing
 
-## 1. Project Information
+## Project Information
 
 | Item | Details |
 |---|---|
 | Programme | Networkwalks Cybersecurity Internship |
 | Batch | B084 |
 | Pentester | Tashayna McIntosh |
-| Assessment | Web Application Penetration Testing |
+| Project | Mediroza Security Assessment |
+| Assessment Type | Web Application Penetration Testing |
 | Date | November 2026 |
 | Environment | Authorized Practice Laboratory |
-| Project | Mediroza Security Assessment |
 
-## 2. Table of Contents
+## Official Penetration Testing Report
 
-- [Executive Summary](#3-executive-summary)
-- [Scope and Objectives](#4-scope-and-objectives)
-- [Milestone 1 – Reconnaissance](#5-milestone-1--reconnaissance)
-- [Milestone 2 – Document Security](#6-milestone-2--document-security)
-- [Milestone 3 – Information Exposure](#7-milestone-3--information-exposure)
-- [Security Findings](#8-security-findings)
-- [Remediation Recommendations](#9-remediation-recommendations)
-- [Challenges and Lessons Learned](#10-challenges-and-lessons-learned)
-- [Conclusion](#11-conclusion)
-- [Disclaimer](#12-disclaimer)
+📄 [Read the Full Penetration Testing Report](documentation/Penetration_Testing_Report.md)
 
-## 3. Executive Summary
+## Table of Contents
 
-This penetration testing assessment was conducted as part of
-Week 4 of the Networkwalks Cybersecurity Internship.
+- [Project Overview](#project-overview)
+- [Assessment Objectives](#assessment-objectives)
+- [Milestone 1 – Reconnaissance](#milestone-1--reconnaissance)
+- [Milestone 2 – Document Security](#milestone-2--document-security)
+- [Milestone 3 – Information Exposure](#milestone-3--information-exposure)
+- [Security Findings](#security-findings)
+- [Lessons Learned](#lessons-learned)
+- [Repository Structure](#repository-structure)
+- [Disclaimer](#disclaimer)
 
-The assessment focused on a simulated healthcare application
-and evaluated its security posture across three project
-milestones.
+## Project Overview
 
-The project provided practical exposure to infrastructure
-reconnaissance, application security, document protection,
-information exposure and security reporting.
+This project was completed as part of Week 4 of the
+Networkwalks Cybersecurity Internship.
 
-## 4. Scope and Objectives
+The assessment evaluated the security posture of a simulated
+healthcare organization across three milestones, focusing on
+infrastructure reconnaissance, application security, document
+protection and confidential information exposure.
 
-The objectives of this assessment were to:
+## Assessment Objectives
 
-- Conduct infrastructure and application reconnaissance.
-- Identify publicly observable technologies and services.
-- Examine authentication and authorization controls.
-- Evaluate document security mechanisms.
-- Assess the protection of historical application backups.
-- Examine potential exposure of confidential information.
-- Document observations and recommend corrective measures.
+- Identify publicly observable infrastructure and technologies.
+- Evaluate application authentication and authorization controls.
+- Assess document protection mechanisms.
+- Evaluate the security of historical application backups.
+- Document security findings and remediation recommendations.
 
-## 5. Milestone 1 – Reconnaissance
+## Milestone 1 – Reconnaissance
 
-### 5.1 Objective
+The first milestone focused on understanding the application's
+infrastructure, technologies and publicly observable security
+controls.
 
-To establish an understanding of the application's
-infrastructure, technologies and externally observable
-security posture.
-
-### 5.2 Tools Used
+### Tools Used
 
 | Tool | Purpose |
 |---|---|
@@ -68,13 +62,13 @@ security posture.
 | cURL | HTTP response analysis |
 | Wafw00f | Web application firewall identification |
 | DNSRecon | DNS infrastructure assessment |
-| Nmap | Network and service reconnaissance |
+| Nmap | Network and service assessment |
 
-### 5.3 Supporting Evidence
+### Supporting Evidence
 
 #### WHOIS Lookup
 
-![WHOIS Lookup](screenshots/M1/1_Whois_MH.png)
+![WHOIS Results](screenshots/M1/1_Whois_MH.png)
 
 #### Web Technology Identification
 
@@ -84,7 +78,7 @@ security posture.
 
 ![Nslookup Results](screenshots/M1/3_Nslookup_MH.png)
 
-#### HTTP Response Inspection
+#### HTTP Response Analysis
 
 ![cURL Results](screenshots/M1/4_Curl_MH.png)
 
@@ -96,134 +90,73 @@ security posture.
 
 ![DNSRecon Results](screenshots/M1/6_DNSrecon_MH.png)
 
-[View complete Milestone 1 evidence](screenshots/M1/)
+[View Milestone 1 Evidence](screenshots/M1/)
 
+## Milestone 2 – Document Security
 
-### 5.4 Observations
+The second milestone evaluated the effectiveness of document
+protection mechanisms within the simulated healthcare environment.
 
-The reconnaissance exercise provided insight into the
-application's publicly observable infrastructure,
-web technologies and security controls.
+The assessment involved three protected laboratory documents.
+Additional troubleshooting was required during the evaluation
+of the third document.
 
-The milestone demonstrated the importance of gathering,
-validating and interpreting information during a security
-assessment.
+The findings emphasized the importance of robust encryption,
+strong password policies and appropriate document access controls.
 
-## 6. Milestone 2 – Document Security
+[View Milestone 2 Evidence](screenshots/M2/)
 
-### 6.1 Objective
+## Milestone 3 – Information Exposure
 
-To evaluate the effectiveness of document protection
-mechanisms within the simulated healthcare environment.
+The third milestone focused on historical application resources
+and the protection of confidential organizational information.
 
-### 6.2 Assessment Overview
+The assessment highlighted the importance of securing backup
+resources and applying appropriate access restrictions to
+employee and organizational records.
 
-The assessment examined the security of three protected
-laboratory documents and documented the challenges
-encountered during their evaluation.
+[View Milestone 3 Evidence](screenshots/M3/)
 
-Additional troubleshooting was required during the third
-document assessment.
+## Security Findings
 
-### 6.3 Supporting Evidence
-
-[View all 12 Milestone 2 screenshots](screenshots/M2/)
-
-### 6.4 Observations
-
-The assessment highlighted the importance of robust
-document protection, strong password policies and
-appropriate encryption configurations.
-
-Organizations handling sensitive medical information
-should implement multiple layers of protection and ensure
-that access is restricted to authorized individuals.
-
-## 7. Milestone 3 – Information Exposure
-
-### 7.1 Objective
-
-To evaluate the security of historical application
-resources and potentially exposed organizational
-information.
-
-### 7.2 Assessment Overview
-
-The assessment examined historical backup resources and
-the protection of simulated confidential organizational
-records.
-
-### 7.3 Supporting Evidence
-
-[View complete Milestone 3 evidence](screenshots/M3/)
-
-### 7.4 Observations
-
-Historical backups and confidential organizational records
-require the same security protections as active
-production resources.
-
-Inadequate protection could result in unauthorized
-disclosure of sensitive employee, financial and
-organizational information.
-
-## 8. Security Findings
-
-| ID | Security Area | Potential Impact |
+| Finding | Security Area | Potential Impact |
 |---|---|---|
-| F-01 | Authentication controls | Unauthorized application access |
-| F-02 | Document protection | Exposure of confidential documents |
-| F-03 | Backup security | Disclosure of historical information |
-| F-04 | Confidential information protection | Unauthorized disclosure of organizational records |
+| F-01 | Authentication and authorization | Unauthorized access |
+| F-02 | Document protection | Confidential document disclosure |
+| F-03 | Backup security | Historical information exposure |
+| F-04 | Confidential information protection | Organizational data exposure |
 
-## 9. Remediation Recommendations
+Detailed findings and remediation recommendations are available
+in the [Official Penetration Testing Report](documentation/Penetration_Testing_Report.md).
 
-| Security Area | Recommended Action |
-|---|---|
-| Authentication | Implement strong authentication and consistent login responses |
-| Authorization | Validate user permissions for protected resources |
-| Document security | Apply strong encryption and password policies |
-| Backup management | Restrict access to backup resources |
-| Data protection | Implement appropriate data classification and access controls |
-| Monitoring | Monitor suspicious authentication and resource access events |
-| Security testing | Conduct periodic assessments and remediation validation |
+## Lessons Learned
 
-## 10. Challenges and Lessons Learned
+Completing this project as a beginner required persistence,
+independent research and technical troubleshooting.
 
-Completing this project as a beginner presented several
-technical challenges.
+The experience strengthened my understanding of:
 
-Determining which tools to use, interpreting their
-results and troubleshooting unexpected outcomes required
-independent research, patience and persistence.
-
-The project strengthened my understanding of:
-
-- Web application security.
-- Infrastructure reconnaissance.
-- Authentication and access controls.
-- Document security.
+- Infrastructure and web application reconnaissance.
+- Authentication and authorization controls.
+- Document protection mechanisms.
 - Information exposure risks.
-- Technical troubleshooting.
-- Evidence collection and security reporting.
+- Security evidence collection.
+- Technical documentation and reporting.
 
-## 11. Conclusion
+## Repository Structure
 
-The Week 4 penetration testing project provided practical
-experience in evaluating different aspects of web
-application security within a simulated environment.
+| Directory | Contents |
+|---|---|
+| [Documentation](documentation/) | Formal penetration testing report |
+| [Milestone 1](screenshots/M1/) | Reconnaissance evidence |
+| [Milestone 2](screenshots/M2/) | Document security evidence |
+| [Milestone 3](screenshots/M3/) | Information exposure evidence |
 
-Despite the challenges encountered, completing the
-assessment strengthened my technical knowledge,
-problem-solving abilities and understanding of the
-importance of protecting sensitive information.
-
-## 12. Disclaimer
+## Disclaimer
 
 This project was conducted within an authorized practice
 environment for educational purposes as part of the
 Networkwalks Cybersecurity Internship.
 
-All patient records, employee information and organizational
-data presented within the assessment are fictitious and
-were provided for cybersecurity training purposes.
+All patient, employee and organizational records are
+fictitious and were provided for cybersecurity training.
