@@ -14,7 +14,9 @@
 
 ## Official Penetration Testing Report
 
-📄 [Read the Full Penetration Testing Report]([Official Penetration Testing Report](documentation/Penetration_Testing.md)
+📄 [Read the Full Penetration Testing Report]
+
+([Official Penetration Testing Report](documentation/Penetration_Testing.md)
 
 ## Table of Contents
 
