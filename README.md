@@ -12,9 +12,7 @@
 | Date | November 2026 |
 | Environment | Authorized Practice Laboratory |
 
-## Official Penetration Testing Report
-
-📄 [Read the Full Penetration Testing Report](documentation/Penetration_Testing_Report.md)
+[Official Penetration Testing Report](documentation/Penetration_Testing.md)
 
 ## Table of Contents
 
